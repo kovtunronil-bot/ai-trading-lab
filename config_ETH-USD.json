@@ -24,7 +24,7 @@
     "note": "manual: legacy atr_breakout (S0.57, DD-40%) had no validation in 5 windows; flag_fw halves DD, framework-gated entries/SL/TP. 2y NEGATIVE (recent era) - honest risk, monitored."
   },
   "updated": "2026-09-05T14:40:00",
-  "fw_entry": 1517.9301,
-  "fw_sl": 1396.5,
-  "fw_tp": 1610.4742
+  "fw_entry": 1517.1899,
+  "fw_sl": 1395.81,
+  "fw_tp": 1609.7341
 }
