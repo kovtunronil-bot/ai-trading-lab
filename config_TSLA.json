@@ -22,5 +22,8 @@
     "mode": "orb_fw",
     "framework_sharpe": 3.55,
     "note": "Sharpe-driven promotion from framework backtest"
-  }
+  },
+  "fw_entry": 393.33,
+  "fw_sl": 361.86,
+  "fw_tp": 494.1643
 }
